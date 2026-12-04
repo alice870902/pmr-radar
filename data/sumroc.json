@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:12:47.139434+00:00",
+  "updated_at": "2026-12-04T09:34:46.323956+00:00",
   "sources": [
     {
       "id": "sumroc",
@@ -644,6 +644,21 @@
       "source_name": "台灣復健醫學會"
     },
     {
+      "id": "pmr-4591",
+      "type": "activity",
+      "title": "第十一屆神經骨骼肌肉系統超音波工作坊115.12.12(共6時30分)、115.12.13(共7時)(2.6/3.5點)",
+      "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4591.html",
+      "location": "台北國際會議中心",
+      "organizer": "中華民國醫用超音波學會",
+      "credits": "",
+      "date_raw": "2026/12/12",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-12",
+      "can_register": false,
+      "source_id": "pmr",
+      "source_name": "台灣復健醫學會"
+    },
+    {
       "id": "pmr-4582",
       "type": "activity",
       "title": "2026年 Prolotherapy of Shoulder 肩關節增生療法115.12.12(共1時)(0.5點)",
@@ -894,6 +909,66 @@
       "date_raw": "2027/01/16",
       "date_start": "2027-01-16",
       "date_end": "2027-01-16",
+      "can_register": false,
+      "source_id": "pmr",
+      "source_name": "台灣復健醫學會"
+    },
+    {
+      "id": "pmr-4590",
+      "type": "activity",
+      "title": "【線上課程】高齡健康、影像診斷與運動照護系列課程116.01.01-116.03.31(共3時9分)(1.91點)",
+      "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4590.html",
+      "location": "線上課程",
+      "organizer": "宏恩醫療財團法人宏恩綜合醫院復健科",
+      "credits": "",
+      "date_raw": "2027/03/31",
+      "date_start": "2027-03-31",
+      "date_end": "2027-03-31",
+      "can_register": false,
+      "source_id": "pmr",
+      "source_name": "台灣復健醫學會"
+    },
+    {
+      "id": "pmr-4588",
+      "type": "activity",
+      "title": "【線上課程】脊椎手術及術後照護系列課程116.01.01-116.03.31(共3時20分)(1.67點)",
+      "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4588.html",
+      "location": "線上課程",
+      "organizer": "宏恩醫療財團法人宏恩綜合醫院復健科",
+      "credits": "",
+      "date_raw": "2027/03/31",
+      "date_start": "2027-03-31",
+      "date_end": "2027-03-31",
+      "can_register": false,
+      "source_id": "pmr",
+      "source_name": "台灣復健醫學會"
+    },
+    {
+      "id": "pmr-4587",
+      "type": "activity",
+      "title": "【線上課程】吞嚥生理介紹及臨床治療系列課程116.01.01-116.03.31(共3時13分)(2.35點)",
+      "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4587.html",
+      "location": "線上課程",
+      "organizer": "宏恩醫療財團法人宏恩綜合醫院復健科",
+      "credits": "",
+      "date_raw": "2027/03/31",
+      "date_start": "2027-03-31",
+      "date_end": "2027-03-31",
+      "can_register": false,
+      "source_id": "pmr",
+      "source_name": "台灣復健醫學會"
+    },
+    {
+      "id": "pmr-4589",
+      "type": "activity",
+      "title": "【線上課程】下肢生物力學與足踝矯正技術系列課程116.01.01-116.12.31(共2時30分)(1.25點)",
+      "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4589.html",
+      "location": "線上課程",
+      "organizer": "宏恩醫療財團法人宏恩綜合醫院復健科",
+      "credits": "",
+      "date_raw": "2027/12/31",
+      "date_start": "2027-12-31",
+      "date_end": "2027-12-31",
       "can_register": false,
       "source_id": "pmr",
       "source_name": "台灣復健醫學會"
@@ -1814,7 +1889,7 @@
       "source_name": "台灣運動醫學醫學會"
     },
     {
-      "id": "tps-210637",
+      "id": "tps-570225",
       "type": "activity",
       "title": "Asia Pacific Pain Summit 2027-APPS 2027",
       "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/2/3201",
@@ -1829,7 +1904,7 @@
       "source_name": "台灣疼痛醫學會"
     },
     {
-      "id": "tps-199432",
+      "id": "tps-57122",
       "type": "activity",
       "title": "台灣疼痛醫學會116年度 疼痛專科醫師考試工作坊",
       "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/2/3190",
@@ -1844,7 +1919,7 @@
       "source_name": "台灣疼痛醫學會"
     },
     {
-      "id": "tps-401991",
+      "id": "tps-840206",
       "type": "activity",
       "title": "Vision Interventional Pain Symposium - Hualien Chapter (VIPS-Hualien 2027)",
       "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/2/3181",
@@ -1859,10 +1934,10 @@
       "source_name": "台灣疼痛醫學會"
     },
     {
-      "id": "tps-186495",
+      "id": "tps-939455",
       "type": "activity",
       "title": "超音波導引神經阻斷工作坊",
-      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#28168",
+      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#39251",
       "location": "",
       "organizer": "台灣疼痛醫學會、義大醫院麻醉部",
       "credits": "6",
@@ -1874,10 +1949,10 @@
       "source_name": "台灣疼痛醫學會"
     },
     {
-      "id": "tps-539572",
+      "id": "tps-88252",
       "type": "activity",
       "title": "2026 台灣疼痛醫學會 全人整合醫學教育 系列工作坊  「基因、腸腦軸、食品毒素、營養與疼痛」",
-      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#24632",
+      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#56152",
       "location": "",
       "organizer": "台灣疼痛醫學會、台灣區域麻醉暨止痛醫學會",
       "credits": "台灣疼痛醫學會會員：10",
@@ -1889,7 +1964,7 @@
       "source_name": "台灣疼痛醫學會"
     },
     {
-      "id": "tps-626157",
+      "id": "tps-963226",
       "type": "activity",
       "title": "TSfN2026 – Interdisciplinary Neuroscience Congress",
       "url": "https://tsfn.neuroscience.org.tw/registration",
@@ -1904,10 +1979,10 @@
       "source_name": "台灣疼痛醫學會"
     },
     {
-      "id": "tps-519984",
+      "id": "tps-572204",
       "type": "activity",
       "title": "Vision Interventional Pain Symposium (VIPS 2026)",
-      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#93753",
+      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#46430",
       "location": "",
       "organizer": "台灣疼痛醫學會、台中慈濟醫院疼痛治療科、花蓮慈濟醫院麻醉部疼痛科",
       "credits": "Core Topic Lecture＋工作坊：16",
@@ -1919,10 +1994,10 @@
       "source_name": "台灣疼痛醫學會"
     },
     {
-      "id": "tps-413938",
+      "id": "tps-644824",
       "type": "activity",
       "title": "Vision Interventional Pain Symposium (VIPS 2026)-for Overseas",
-      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#975",
+      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#40205",
       "location": "",
       "organizer": "台灣疼痛醫學會、台中慈濟醫院疼痛治療科、花蓮慈濟醫院麻醉部疼痛科",
       "credits": "Core Lecture + Workshop：",
@@ -1934,10 +2009,10 @@
       "source_name": "台灣疼痛醫學會"
     },
     {
-      "id": "tps-356892",
+      "id": "tps-762125",
       "type": "activity",
       "title": "VIPS-Essentials 2026 – Learning from the Master",
-      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#10898",
+      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#98752",
       "location": "",
       "organizer": "台灣疼痛醫學會",
       "credits": "Lecture＋工作坊（實作組）：16",
@@ -1949,10 +2024,10 @@
       "source_name": "台灣疼痛醫學會"
     },
     {
-      "id": "tps-680466",
+      "id": "tps-848419",
       "type": "activity",
       "title": "第三屆史丹佛連續性導管周邊神經阻斷術",
-      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#7402",
+      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#33648",
       "location": "",
       "organizer": "三軍總醫院、台灣麻醉醫學會、台灣疼痛醫學會",
       "credits": "A. 上午超音波課程：6",
@@ -1964,7 +2039,7 @@
       "source_name": "台灣疼痛醫學會"
     },
     {
-      "id": "tps-394998",
+      "id": "tps-553233",
       "type": "activity",
       "title": "2026台灣疼痛醫學會年會暨國際學術研討會",
       "url": "https://tps.pain.org.tw/#top",
@@ -1979,10 +2054,10 @@
       "source_name": "台灣疼痛醫學會"
     },
     {
-      "id": "tps-715616",
+      "id": "tps-208881",
       "type": "activity",
       "title": "Asia Pacific Pain Summit (APPS)-曼谷",
-      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#30962",
+      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#62876",
       "location": "",
       "organizer": "台灣疼痛醫學會",
       "credits": "16",
@@ -1994,10 +2069,10 @@
       "source_name": "台灣疼痛醫學會"
     },
     {
-      "id": "tps-343002",
+      "id": "tps-171663",
       "type": "activity",
       "title": "台灣疼痛醫學會115 年度 疼痛專科醫師考試工作坊",
-      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#93550",
+      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#544",
       "location": "",
       "organizer": "台灣疼痛醫學會",
       "credits": "8",
@@ -2009,10 +2084,10 @@
       "source_name": "台灣疼痛醫學會"
     },
     {
-      "id": "tps-584569",
+      "id": "tps-170654",
       "type": "activity",
       "title": "Vision Interventional Pain Symposium - Hualien Chapter (VIPS-Hualien 2026)",
-      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#11509",
+      "url": "https://www.pain.org.tw/index.php/educlass_page/index/33/1/8#65161",
       "location": "",
       "organizer": "台灣疼痛醫學會、花蓮慈濟醫院麻醉部疼痛科",
       "credits": "15",
